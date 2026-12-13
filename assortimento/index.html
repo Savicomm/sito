@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assortimento – Savicomm</title>
+<meta name="description" content="L'assortimento Savicomm: pollo, tacchino, animali da cortile, bovino, suino, agnello, selvaggina, uova e ovoprodotti. Laboratorio di sezionamento a Nogara (VR).">
+<link href="../fonts/fonts.css" rel="stylesheet">
+<style>
+/* VOICE: elenco da banco, chiaro come un listino senza prezzi
+   IDEA: il listino appeso in laboratorio, diviso per famiglia
+   PICTURE: la lista stessa, con filtri per famiglia e ricerca subito in alto
+   COLOUR and TYPE: crema, rosso mattone, verde Savicomm come il folder; Montserrat + Open Sans
+   LAYOUT: barra filtri fissa, famiglie a bande, prodotti in griglia che diventa colonna su telefono */
+:root{color-scheme:light;--bg:#F7F3EC;--bg2:#EFE8DC;--card:#fff;--ink:#1A1A1A;--mut:#4A4640;--line:#DDD6CB;--acc:#00843A;--red:#A8321E;--lab:#00843A;--band:#7A2418;--band2:#F3C6B5;--sea:#E9A23B}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Open Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.lab{font:700 14px/1 Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--lab);margin-bottom:14px}
+.lab::before{content:"";display:block;width:52px;height:5px;background:var(--red);margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:700 16px Montserrat,sans-serif;text-decoration:none}
+.btn.p{background:var(--acc);color:#fff}.btn.p:hover{background:#006d30}
+.btn.s{border:1.5px solid var(--red);color:var(--red)}.btn.s:hover{background:var(--red);color:#fff}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.top img{height:50px;width:auto;display:block}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand span{font:700 12px/1.25 Montserrat,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);border-left:1.5px solid #CFC6B8;padding-left:12px;white-space:nowrap}
+
+.nav{display:flex;gap:26px;align-items:center;font:600 15px Montserrat,sans-serif}
+.nav a{text-decoration:none;color:var(--mut)}.nav a:hover{color:var(--red)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px;color:#fff}.nav .btn:hover{color:#fff}
+@media(max-width:860px){.nav a:not(.btn){display:none}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Savicomm, torna alla home"><img src="../img/logo-nero.svg" alt="Savicomm"><span>dal<br>1989</span></a>
+    <nav class="nav" aria-label="Sezioni">
+      <a href="../index.html#chi-siamo">Chi siamo</a>
+      <a href="../index.html#servizi">Cosa facciamo</a>
+      <a href="../index.html#contatti">Contatti</a>
+      <a class="btn p" href="https://wa.me/393468974365">Scrivici su WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.intro{position:relative;overflow:hidden;background:#0d0d0d;border-bottom:10px solid var(--band);--lab:#F3C6B5}
+.intro>img{position:absolute;top:0;right:0;width:46%;height:100%;object-fit:cover;object-position:center 70%}
+.intro::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0d0d0d 0%,#0d0d0d 50%,rgba(13,13,13,.4) 62%,rgba(13,13,13,0) 78%)}
+.intro .wrap{position:relative;z-index:2;padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(36px,5vw,60px)}
+.intro h1{font-size:clamp(34px,4.6vw,54px);font-weight:800;max-width:14ch;color:#fff}
+.intro p{color:#ddd8d0;max-width:48ch;margin-top:18px;font-size:clamp(16px,1.5vw,19px)}
+.intro .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media(max-width:760px){.intro>img{display:none}.intro::before{display:none}}
+</style>
+<section class="intro">
+  <img src="../img/macellerie.jpg" alt="">
+  <div class="wrap">
+    <div class="lab">Assortimento</div>
+    <h1>Il nostro assortimento</h1>
+    <p>I prodotti che trattiamo con continuità, sezionati a mano nel nostro laboratorio di Nogara. Lavoriamo su misura: disosso, porzionatura a peso, sottovuoto, fresco e surgelato, senza minimi d'ordine.</p>
+    <div class="cta">
+      <a class="btn p" href="https://wa.me/393468974365?text=Buongiorno%2C%20vorrei%20ricevere%20il%20vostro%20listino%20settimanale.">Richiedi il listino settimanale</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.bar{position:sticky;top:0;z-index:10;background:#F7F3ECf2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:grid;gap:12px;padding-top:14px;padding-bottom:14px}
+.srch{position:relative;max-width:420px}
+.srch svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--mut);width:20px;height:20px}
+.srch input{width:100%;min-height:46px;padding:0 14px 0 44px;border-radius:999px;border:1px solid #CFC6B8;background:#fff;color:var(--ink);font:16px 'Open Sans',sans-serif}
+.chs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.chs::-webkit-scrollbar{display:none}
+.chs button{flex:none;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid #CFC6B8;background:#fff;color:var(--mut);font:600 15px 'Open Sans',sans-serif;cursor:pointer;white-space:nowrap}
+.chs button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+</style>
+<div class="bar">
+  <div class="wrap">
+    <label class="srch"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Cerca un prodotto (es. faraona, lombata, tuorlo)" aria-label="Cerca un prodotto"></label>
+    <div class="chs" id="chs" role="group" aria-label="Filtra per famiglia"></div>
+  </div>
+</div>
+
+<style>
+.list{padding:clamp(28px,4vw,48px) 0 clamp(40px,6vw,72px)}
+.fm{padding:28px 0 34px;border-bottom:1px solid var(--line)}
+.fm:first-child{padding-top:0}
+.fm>h2{font-size:clamp(26px,3vw,34px);font-weight:800;display:flex;align-items:baseline;gap:14px}
+.fm>h2::before{content:"";align-self:center;width:6px;height:.9em;background:var(--red);border-radius:2px}
+.fm>h2 small{font:600 15px 'Open Sans',sans-serif;color:var(--mut)}
+.gr{margin-top:22px}
+.gr h3{font:700 14px Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--lab);margin-bottom:10px}
+.items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.it{border:1px solid #ECE5D9;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border-radius:10px;padding:10px 8px 10px 16px;min-height:56px}
+.it .t{display:grid;gap:2px}
+.it b{font-weight:600;font-size:16px;line-height:1.3}
+.it em{font-style:normal;font-size:14px;color:var(--mut)}
+.bd{display:inline-block;font:700 11px/1 Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:4px 7px;border-radius:5px;margin-left:6px;vertical-align:2px}
+.bd.n{background:var(--acc);color:#fff}.bd.s{background:var(--sea);color:#2b1d00}
+.ask{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:var(--acc);text-decoration:none}
+.ask:hover{background:#00843A14}
+.empty{display:none;padding:40px 0;color:var(--mut);font-size:18px}
+.empty a{color:var(--acc)}
+@media(max-width:960px){.items{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.items{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="list">
+  <div class="wrap">
+    <div id="fams"></div>
+    <p class="empty" id="empty"></p>
+  </div>
+</main>
+
+<style>
+.cerca{--ink:#fff;--mut:#F3D9CF;--lab:#F3C6B5;color:#fff;background:var(--band);padding:clamp(48px,7vw,88px) 0}
+.cerca .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px 64px;align-items:center}
+.cerca h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+.cerca p{color:var(--mut);margin-top:16px;max-width:52ch}
+.cerca .cta{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.cerca .note{font-size:14px;color:#F3D9CF}
+.cerca .lab::before{background:#F3C6B5}
+.cerca .btn.s{border-color:#ffffffaa;color:#fff}.cerca .btn.s:hover{background:#fff;color:var(--band)}
+@media(max-width:860px){.cerca .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="cerca">
+  <div class="wrap">
+    <div>
+      <div class="lab">Siamo grossisti</div>
+      <h2>Non lo trovi qui? Chiedilo.</h2>
+      <p>Qui vedi ciò che trattiamo con continuità, ma non è un limite. Per un taglio speciale o un prodotto fuori elenco ci attiviamo per procurartelo e ti aggiorniamo su disponibilità e consegna.</p>
+    </div>
+    <div class="cta">
+      <a class="btn p" href="https://wa.me/393468974365?text=Buongiorno%2C%20cerco%20un%20prodotto%20che%20non%20vedo%20nel%20vostro%20assortimento%3A%20"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Chiedi su WhatsApp</a>
+      <a class="btn s" href="tel:+390442510222">Chiama 0442 510222</a>
+      <p class="note">I prezzi sono nel listino settimanale, inviato su richiesta.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0;font-size:14px;color:var(--mut)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.foot img{height:60px;width:auto}
+.foot nav{display:flex;gap:20px}.foot nav a{color:var(--ink)}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <img src="../img/logo-nero.svg" alt="Savicomm">
+    <div>Savicomm S.r.l. · Via Mottella 17, 37054 Nogara (VR) · P.IVA 05231760231<br>Laboratorio riconosciuto CE n. IT X6285 CE · Savicomm dal 1989</div>
+    <nav aria-label="Note legali"><a href="../privacy.html">Privacy</a><a href="../privacy.html#cookie">Cookie</a></nav>
+  </div>
+</footer>
+
+<script id="riserva" type="application/json">[["Famiglia", "Gruppo", "Prodotto", "Dettaglio", "Evidenza", "Visibile"], ["Pollo", "Interi a busto", "Bustone pollo giallo pesante", "2,2–3,0 kg", "", "SI"], ["Pollo", "Interi a busto", "Pollo a busto", "varie pezzature", "", "SI"], ["Pollo", "Interi a busto", "Pollo collo nudo", "", "", "SI"], ["Pollo", "Interi a busto", "Galletto amburghese", "", "", "SI"], ["Pollo", "Parti e frattaglie", "Petto", "", "", "SI"], ["Pollo", "Parti e frattaglie", "Petto a fette", "", "", "SI"], ["Pollo", "Parti e frattaglie", "Cosce", "", "", "SI"], ["Pollo", "Parti e frattaglie", "Sovracosce", "", "", "SI"], ["Pollo", "Parti e frattaglie", "Fusi", "", "", "SI"], ["Pollo", "Parti e frattaglie", "Coscette", "", "", "SI"], ["Pollo", "Parti e frattaglie", "Quarto posteriore", "", "", "SI"], ["Pollo", "Parti e frattaglie", "Ali e alette", "", "", "SI"], ["Pollo", "Parti e frattaglie", "Fegati e cuori", "", "", "SI"], ["Pollo", "Parti e frattaglie", "Durelli", "", "", "SI"], ["Tacchino", "", "Fesa di tacchino maschio", "", "", "SI"], ["Tacchino", "", "Fesa di tacchina", "", "", "SI"], ["Tacchino", "", "Fesa a fette", "", "", "SI"], ["Tacchino", "", "Fusi", "", "", "SI"], ["Tacchino", "", "Sovracosce e cosce", "", "", "SI"], ["Tacchino", "", "Ali", "", "", "SI"], ["Tacchino", "", "Durelli e cuori", "", "", "SI"], ["Tacchino", "", "Tacchina e tacchino a busto", "", "", "SI"], ["Animali da cortile", "Gallina, gallo e cappone", "Gallina pesante a busto", "", "", "SI"], ["Animali da cortile", "Gallina, gallo e cappone", "Gallina rossa a busto", "", "", "SI"], ["Animali da cortile", "Gallina, gallo e cappone", "Gallina allevata a terra", "", "", "SI"], ["Animali da cortile", "Gallina, gallo e cappone", "Gallo", "", "", "SI"], ["Animali da cortile", "Gallina, gallo e cappone", "Cappone", "", "", "SI"], ["Animali da cortile", "Gallina, gallo e cappone", "Cappone nostrano", "", "", "SI"], ["Animali da cortile", "Gallina, gallo e cappone", "Creste di gallo", "", "", "SI"], ["Animali da cortile", "Coniglio", "Coniglio intero", "varie pezzature", "", "SI"], ["Animali da cortile", "Coniglio", "Coniglio riproduttore", "", "", "SI"], ["Animali da cortile", "Coniglio", "Cosce di coniglio", "", "", "SI"], ["Animali da cortile", "Faraona", "Faraona di voliera", "", "", "SI"], ["Animali da cortile", "Faraona", "Faraona", "", "", "SI"], ["Animali da cortile", "Faraona", "Faraona disossata", "", "", "SI"], ["Animali da cortile", "Faraona", "Petto e cosce di faraona", "", "", "SI"], ["Animali da cortile", "Anatra, oca e quaglie", "Anatra muta", "", "", "SI"], ["Animali da cortile", "Anatra, oca e quaglie", "Anatra a busto", "", "", "SI"], ["Animali da cortile", "Anatra, oca e quaglie", "Petto d'anatra", "", "", "SI"], ["Animali da cortile", "Anatra, oca e quaglie", "Cosce e fegati d'anatra", "", "", "SI"], ["Animali da cortile", "Anatra, oca e quaglie", "Polpa e spezzatino d'anatra", "", "", "SI"], ["Animali da cortile", "Anatra, oca e quaglie", "Oca", "", "", "SI"], ["Animali da cortile", "Anatra, oca e quaglie", "Quaglie a busto", "conf. da 10", "", "SI"], ["Agnello", "", "Carrè d'agnello", "", "", "SI"], ["Agnello", "", "French rack", "", "", "SI"], ["Agnello", "", "Costolette", "", "", "SI"], ["Agnello", "", "Cosce", "", "", "SI"], ["Agnello", "", "Agnello intero", "", "", "SI"], ["Selvaggina", "", "Polpa di cinghiale", "", "", "SI"], ["Selvaggina", "", "Polpa di cervo", "", "", "SI"], ["Selvaggina", "", "Polpa di capriolo", "", "", "SI"], ["Selvaggina", "", "Polpa di lepre", "", "", "SI"], ["Selvaggina", "", "Lepre", "", "", "SI"], ["Selvaggina", "", "Fagiano e germano", "", "", "SI"], ["Selvaggina", "", "Piccione", "", "", "SI"], ["Bovino e vitello", "Scottona", "Lombata", "", "", "SI"], ["Bovino e vitello", "Scottona", "Costata", "", "", "SI"], ["Bovino e vitello", "Scottona", "Roastbeef", "", "", "SI"], ["Bovino e vitello", "Scottona", "Picanha", "", "", "SI"], ["Bovino e vitello", "Bovino", "Copertina", "", "", "SI"], ["Bovino e vitello", "Bovino", "Fesa e fesa francese", "", "", "SI"], ["Bovino e vitello", "Bovino", "Noce · sottofesa", "", "", "SI"], ["Bovino e vitello", "Bovino", "Girello · scamone", "", "", "SI"], ["Bovino e vitello", "Bovino", "Stinco · campanello", "", "", "SI"], ["Bovino e vitello", "Bovino", "Lingua · fegato", "", "", "SI"], ["Bovino e vitello", "Bovino", "Trippa cotta", "", "", "SI"], ["Bovino e vitello", "Vitello", "Carrè di vitello", "", "", "SI"], ["Bovino e vitello", "Vitello", "Girello · sottofesa", "", "", "SI"], ["Bovino e vitello", "Vitello", "Stinchi", "", "", "SI"], ["Suino", "", "Lonza", "", "", "SI"], ["Suino", "", "Lombo", "", "", "SI"], ["Suino", "", "Costa di lombo · braciole", "", "", "SI"], ["Suino", "", "Filetto", "", "", "SI"], ["Suino", "", "Coppa fresca", "", "", "SI"], ["Suino", "", "Spalla disossata", "", "", "SI"], ["Suino", "", "Coscia con osso", "", "", "SI"], ["Suino", "", "Costine · ribs loin", "", "", "SI"], ["Suino", "", "Pancetta tesa", "", "", "SI"], ["Suino", "", "Guanciale", "", "", "SI"], ["Suino", "", "Stinco", "", "", "SI"], ["Uova e ovoprodotti", "Uova fresche cat. A", "Uova L pasta gialla", "sfuse o conf. da 6", "", "SI"], ["Uova e ovoprodotti", "Uova fresche cat. A", "Uova XL pasta gialla", "sfuse o conf. da 6", "", "SI"], ["Uova e ovoprodotti", "Uova fresche cat. A", "Uova da galline allevate a terra", "conf. da 6", "", "SI"], ["Uova e ovoprodotti", "Uova fresche cat. A", "Uova di quaglia", "conf. da 18", "", "SI"], ["Uova e ovoprodotti", "Ovoprodotti pastorizzati", "Tuorlo", "", "", "SI"], ["Uova e ovoprodotti", "Ovoprodotti pastorizzati", "Misto d'uovo", "", "", "SI"], ["Uova e ovoprodotti", "Ovoprodotti pastorizzati", "Albume", "", "", "SI"], ["Uova e ovoprodotti", "Ovoprodotti pastorizzati", "Tuorlo zuccherato", "", "", "SI"], ["Uova e ovoprodotti", "Ovoprodotti pastorizzati", "Misto d'uovo in polvere", "", "", "SI"], ["Pronti e gastronomia", "", "Rotolo di pollo", "", "", "NO"], ["Pronti e gastronomia", "", "Rotolo di faraona", "", "", "NO"], ["Pronti e gastronomia", "", "Faraona ripiena", "", "", "NO"], ["Pronti e gastronomia", "", "Salamella artigianale di suino", "", "", "SI"], ["Pronti e gastronomia", "", "Luganega artigianale", "", "", "SI"], ["Pronti e gastronomia", "", "Cotechino fresco", "", "", "SI"], ["Pronti e gastronomia", "", "Spiedini di suino", "", "", "SI"], ["Pronti e gastronomia", "", "Ossibuchi di bovino", "", "", "SI"], ["Pronti e gastronomia", "", "Arrosticini di pecora", "da 40, 100, 200 pz", "", "SI"]]</script>
+<script src="../js/config.js"></script>
+<script src="../js/comune.js"></script>
+<script>
+{
+const ICO = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>';
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug = t => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const norm = t => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+
+function parseCSV(t){const r=[];let row=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==','){row.push(f);f=''}else if(c=='\n'){row.push(f);r.push(row);row=[];f=''}else if(c!='\r')f+=c}if(f||row.length){row.push(f);r.push(row)}return r}
+
+function toItems(rows){
+  const h = rows[0].map(x => norm(x.trim()));
+  const ix = k => h.indexOf(k);
+  const I = {fam:ix('famiglia'),grp:ix('gruppo'),nome:ix('prodotto'),det:ix('dettaglio'),ev:ix('evidenza'),vis:ix('visibile')};
+  if (I.fam < 0 || I.nome < 0) throw new Error('colonne');
+  return rows.slice(1).map(r => ({fam:(r[I.fam]||'').trim(),grp:(r[I.grp]||'').trim(),nome:(r[I.nome]||'').trim(),det:(r[I.det]||'').trim(),ev:(r[I.ev]||'').trim(),vis:(r[I.vis]||'SI').trim()}))
+    .filter(x => x.fam && x.nome && norm(x.vis) !== 'no');
+}
+
+let DATA = [], sel = '';
+const box = document.getElementById('fams'), chs = document.getElementById('chs'), q = document.getElementById('q'), empty = document.getElementById('empty');
+
+function render(){
+  const fams = [...new Set(DATA.map(x => x.fam))];
+  chs.innerHTML = '<button type="button" data-f="" aria-pressed="' + (!sel) + '">Tutto</button>' +
+    fams.map(f => '<button type="button" data-f="' + esc(slug(f)) + '" aria-pressed="' + (sel === slug(f)) + '">' + esc(f) + '</button>').join('');
+  const s = norm(q.value.trim());
+  let n = 0;
+  box.innerHTML = fams.filter(f => !sel || slug(f) === sel).map(f => {
+    const its = DATA.filter(x => x.fam === f && (!s || norm(x.nome + ' ' + x.det + ' ' + x.grp).includes(s)));
+    if (!its.length) return '';
+    n += its.length;
+    const grps = [...new Set(its.map(x => x.grp))];
+    return '<section class="fm" id="' + esc(slug(f)) + '"><h2>' + esc(f) + ' <small>' + its.length + (its.length === 1 ? ' prodotto' : ' prodotti') + '</small></h2>' +
+      grps.map(g => '<div class="gr">' + (g && g !== f ? '<h3>' + esc(g) + '</h3>' : '') + '<ul class="items">' +
+        its.filter(x => x.grp === g).map(x => {
+          const ev = norm(x.ev);
+          const bd = ev.startsWith('novit') ? '<span class="bd n">Novità</span>' : ev.includes('stagion') ? '<span class="bd s">Di stagione</span>' : '';
+          const msg = 'Buongiorno, vorrei informazioni su: ' + x.nome + (x.det ? ' (' + x.det + ')' : '') + '.';
+          return '<li class="it"><span class="t"><b>' + esc(x.nome) + bd + '</b>' + (x.det ? '<em>' + esc(x.det) + '</em>' : '') + '</span>' +
+            '<a class="ask" href="' + esc(waLink(msg)) + '" aria-label="Chiedi su WhatsApp: ' + esc(x.nome) + '" title="Chiedi su WhatsApp">' + ICO + '</a></li>';
+        }).join('') + '</ul></div>').join('') + '</section>';
+  }).join('');
+  empty.style.display = n ? 'none' : 'block';
+  if (!n) empty.innerHTML = 'Nessun prodotto trovato per «' + esc(q.value) + '». Lo cerchiamo noi: <a href="' + esc(waLink('Buongiorno, cerco: ' + q.value.trim() + '. È disponibile?')) + '">chiedilo su WhatsApp</a>.';
+}
+
+chs.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  sel = b.dataset.f; history.replaceState(null, '', sel ? '#' + sel : location.pathname); render();
+  document.querySelector('.list').scrollIntoView({block:'start'});
+});
+q.addEventListener('input', () => { sel = ''; render(); });
+window.addEventListener('hashchange', () => { sel = location.hash.slice(1); render(); });
+
+try { DATA = toItems(JSON.parse(document.getElementById('riserva').textContent)); } catch (e) { DATA = []; }
+sel = location.hash.slice(1);
+render();
+
+const url = 'https://docs.google.com/spreadsheets/d/' + SAVICOMM.sheet + '/gviz/tq?tqx=out:csv';
+fetch(url, {credentials:'omit'}).then(r => { if (!r.ok) throw 0; return r.text(); }).then(t => {
+  const it = toItems(parseCSV(t));
+  if (it.length) { DATA = it; render(); }
+}).catch(() => {});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Savicomm – Carni dal 1989</title>
+<meta name="description" content="Savicomm, Nogara (VR): laboratorio di sezionamento e ingrosso carni dal 1989. Taglio a mano, consegne con mezzi refrigerati propri a macellerie, ristoranti e pasticcerie.">
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+/* VOICE: concreto, da laboratorio, sobrio come il folder (tema Crema)
+   IDEA: il banco del laboratorio di notte, carne illuminata su fondo antracite
+   PICTURE: foto del sezionamento a tutta larghezza nel primo schermo
+   COLOUR and TYPE: crema caldo, rosso mattone, verde Savicomm; apertura e contatti su foto scura; Montserrat + Open Sans
+   LAYOUT: bande a tutta larghezza, contenuto max 1180px, si impila sotto 760px */
+:root{color-scheme:light;--bg:#F7F3EC;--bg2:#EFE8DC;--card:#fff;--ink:#1A1A1A;--mut:#4A4640;--line:#DDD6CB;--acc:#00843A;--acc2:#00843A;--red:#A8321E;--lab:#00843A;--band:#7A2418;--band2:#F3C6B5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Open Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+h3{font-size:21px;font-weight:700;line-height:1.25}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,8vw,104px) 0}
+.lab{font:700 14px/1 Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--lab);margin-bottom:14px}
+.lab::before{content:"";display:block;width:52px;height:5px;background:var(--red);margin-bottom:16px}
+.head .lab::before{margin-inline:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:700 16px Montserrat,sans-serif;text-decoration:none}
+.btn.p{background:var(--acc);color:#fff}.btn.p:hover{background:#006d30}
+.btn.s{border:1.5px solid var(--red);color:var(--red)}.btn.s:hover{background:var(--red);color:#fff}
+.hero .btn.s{border-color:#ffffff88;color:#fff}.hero .btn.s:hover{background:none;border-color:#fff}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:#F7F3ECee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.top img{height:50px;width:auto;display:block}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand span{font:700 12px/1.25 Montserrat,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);border-left:1.5px solid #CFC6B8;padding-left:12px;white-space:nowrap}
+
+.nav{display:flex;gap:26px;align-items:center;font:600 15px Montserrat,sans-serif}
+.nav a{text-decoration:none;color:var(--mut);position:relative}.nav a:hover,.nav a.on{color:var(--red)}
+.nav a.on:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:3px;background:var(--red);border-radius:2px}
+.top{transition:box-shadow .3s}.top.sh{box-shadow:0 6px 24px #1a120a14}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px;color:#fff}.nav .btn:hover{color:#fff}
+@media(max-width:860px){.nav a:not(.btn){display:none}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inizio" aria-label="Savicomm, torna all'inizio"><img src="img/logo-nero.svg" alt="Savicomm"><span>dal<br>1989</span></a>
+    <nav class="nav" aria-label="Sezioni">
+      <a href="#chi-siamo">Chi siamo</a>
+      <a href="#servizi">Cosa facciamo</a>
+      <a href="assortimento/index.html">Assortimento</a>
+            <a href="#contatti">Contatti</a>
+      <a class="btn p" href="https://wa.me/393468974365">Scrivici su WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;overflow:hidden;background:#0d0d0d;border-bottom:10px solid var(--band)}
+.hero>img{position:absolute;top:0;right:0;width:62%;height:100%;object-fit:cover;object-position:40% 75%;animation:zoom 18s ease-out both}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0d0d0d 0%,#0d0d0d 38%,rgba(13,13,13,.55) 50%,rgba(13,13,13,0) 66%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:96px;padding-bottom:clamp(48px,7vw,88px)}
+.hero h1,.hero p{max-width:min(46ch,46vw)}
+.since{font:600 15px Montserrat,sans-serif;letter-spacing:.3em;color:#E9E4DC;margin-bottom:20px}
+.hero h1{font-size:clamp(38px,5.2vw,64px);font-weight:800;line-height:1.04;max-width:12ch;color:#fff}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:#ddd8d0;max-width:46ch;margin-top:22px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+@media(max-width:860px){.hero{display:block;min-height:0}.hero>img{position:relative;width:100%;height:320px;object-position:40% 80%}.hero::before{display:none}.hero .wrap{padding-top:32px}.hero h1,.hero p{max-width:none}}
+</style>
+<section class="hero" id="inizio">
+  <img src="img/hero.jpg" alt="Mani di un macellaio che sezionano un pollo giallo intero su un tagliere professionale">
+  <div class="wrap">
+    <div class="since">DAL 1989 · NOGARA (VR)</div>
+    <h1>Fresco ogni giorno. Tagliato su misura. Puntuale da te.</h1>
+    <p>Laboratorio di sezionamento e ingrosso carni. Lavoriamo per macellerie, ristoranti e pasticcerie tra Verona, Mantova e Milano.</p>
+    <div class="cta">
+      <a class="btn p" href="https://wa.me/393468974365"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg><span data-wa-num>346 897 4365</span></a>
+      <a class="btn s" href="#contatti" data-req="Listino settimanale">Richiedi il listino settimanale</a>
+      <a class="btn s" href="tel:+390442510222"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>0442 510222</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{background:var(--bg)}
+.ab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px);align-items:start}
+.ab .intro p{color:var(--mut);font-size:18px;margin-top:22px}
+.pts{display:grid;gap:0}
+.pt{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;padding:24px 0;border-top:1px solid var(--line)}
+.pt:last-child{border-bottom:1px solid var(--line)}
+.pt b{font:800 30px/1 Montserrat,sans-serif;color:var(--lab)}
+.pt p{color:var(--mut);margin-top:6px}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="chi-siamo">
+  <div class="wrap ab">
+    <div class="intro">
+      <div class="lab">Chi siamo</div>
+      <h2>Lavoriamo la carne a Nogara dal 1989.</h2>
+      <p>Dal 2008 operiamo nel nostro laboratorio di sezionamento con riconoscimento CE: selezioniamo carne fresca direttamente dal macello, la lavoriamo a mano e la consegniamo con mezzi refrigerati propri a macellerie, ristoranti e pasticcerie.</p>
+    </div>
+    <div class="pts">
+      <div class="pt"><b>01</b><div><h3>Fresco, non di magazzino</h3><p>Magazzino leggero e rotazione rapida: riceviamo la carne dal macello quasi quotidianamente, riducendo al minimo i tempi di giacenza.</p></div></div>
+      <div class="pt"><b>02</b><div><h3>Tagliato a mano</h3><p>Sezionamento a banco e massima resa: lavoriamo a mano, non su linea automatica, per garantire tagli puliti e scarti di rifilatura ridotti al minimo.</p></div></div>
+      <div class="pt"><b>03</b><div><h3>Su misura, anche per pochi chili</h3><p>Mezza lombata, mezzo carrè o tagli disossati: lavoriamo su misura e senza minimi d'ordine, garantendo la massima precisione anche su piccole quantità.</p></div></div>
+      <div class="pt"><b>04</b><div><h3>Carne e uova, un solo fornitore</h3><p>Assortimento completo in un'unica consegna: pollame, coniglio, anatra, agnello, bovino e suino, oltre a uova e ovoprodotti. Un solo ordine per semplificare i tuoi approvvigionamenti.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.svc{background:var(--bg2)}
+.svc .head{text-align:center;margin-bottom:clamp(36px,5vw,56px)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{background:var(--card);border-radius:14px;box-shadow:0 1px 0 var(--line);overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.card .tx{padding:24px 24px 28px;display:flex;flex-direction:column;gap:10px}
+.card .k{font:700 13px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--lab)}
+.card p{color:var(--mut);font-size:16px}
+.srv{margin-top:40px;background:var(--band);border-radius:14px;padding:26px 28px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 28px}
+.srv div{color:#fff;display:flex;gap:12px;align-items:center;font:600 16px/1.35 'Open Sans',sans-serif}
+.srv svg{color:var(--band2);width:28px;height:28px}
+@media(max-width:960px){.cards{grid-template-columns:minmax(0,1fr)}.card{flex-direction:row;align-items:center;padding:16px;gap:4px}.card img{width:40%;flex:none;aspect-ratio:4/3;height:auto;align-self:center;border-radius:10px}.card .tx{padding:8px 8px 8px 20px}.srv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.card{flex-direction:column;align-items:stretch;padding:0}.card img{width:100%;aspect-ratio:16/10;border-radius:0}.card .tx{padding:22px 22px 26px}.srv{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band svc" id="servizi">
+  <div class="wrap">
+    <div class="head"><div class="lab">Cosa facciamo</div><h2>Cosa possiamo fare per te</h2></div>
+    <div class="cards">
+      <article class="card">
+        <img src="img/macellerie.jpg" alt="Tagli di pollo giallo su ardesia con coltello" style="object-position:center 68%">
+        <div class="tx"><div class="k">Macellerie</div><h3>Taglio artigianale, pronto per il tuo banco</h3><p>Specialisti nel pollo giallo pesante: intero o tagliato a mano per garantirti la massima resa. Accanto al pollo, tutto l'assortimento di avicoli di nicchia, carni bianche e rosse per un banco sempre completo.</p></div>
+      </article>
+      <article class="card">
+        <img src="img/ristoranti.jpg" alt="Costate di manzo e tagli di maiale, alcuni sottovuoto">
+        <div class="tx"><div class="k">Ristoranti</div><h3>Porzionature precise, zero sprechi in cucina</h3><p>Pezzature e tagli calibrati su richiesta, disponibili anche sottovuoto per una conservazione prolungata.</p></div>
+      </article>
+      <article class="card">
+        <img src="img/pasticcerie.jpg" alt="Uova bianche in alveoli e tuorli in una ciotola">
+        <div class="tx"><div class="k">Pasticcerie</div><h3>Uova fresche e ovoprodotti, puntuali nel tuo laboratorio</h3><p>Uova fresche e ovoprodotti pastorizzati: tuorlo, albume e misto d'uovo. Consegnati a temperatura controllata per le tue lavorazioni quotidiane.</p></div>
+      </article>
+    </div>
+    <div class="srv" aria-label="Il servizio">
+      <div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M4.9 6l14.2 12M19.1 6L4.9 18"/></svg>Fresco e surgelato</div>
+      <div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="6" width="14" height="10"/><path d="M15 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>Consegne plurisettimanali con mezzi propri</div>
+      <div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Zero minimi d'ordine</div>
+      <div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Ordini via telefono, WhatsApp o email</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.proc{background:var(--bg)}
+.proc .head{text-align:center;margin-bottom:clamp(36px,5vw,56px)}
+.proc .head p{color:var(--mut);max-width:56ch;margin:14px auto 0}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;position:relative;counter-reset:f}
+.flow::before{content:"";position:absolute;top:34px;left:12%;right:12%;height:3px;background:linear-gradient(90deg,var(--red) var(--p,0%),#DDD6CB var(--p,0%));transition:--p 1.6s}
+.flow li{position:relative;text-align:center;display:grid;justify-items:center;align-content:start;gap:10px}
+.flow .dot{width:70px;height:70px;border-radius:50%;background:var(--card);border:3px solid var(--red);display:grid;place-items:center;color:var(--red);position:relative;z-index:1;transition:background .4s,color .4s}
+.flow .dot svg{width:30px;height:30px}
+.flow.in .dot{background:var(--red);color:#fff}
+.flow li:nth-child(2) .dot{transition-delay:.35s}.flow li:nth-child(3) .dot{transition-delay:.7s}.flow li:nth-child(4) .dot{transition-delay:1.05s}
+.flow h3{margin-top:6px}
+.flow p{color:var(--mut);font-size:16px;max-width:26ch}
+@property --p{syntax:"<percentage>";inherits:false;initial-value:0%}
+.flow.in::before{--p:100%}
+@media(max-width:860px){.flow{grid-template-columns:minmax(0,1fr);gap:28px}.flow::before{top:0;bottom:0;left:34px;right:auto;width:3px;height:auto;background:linear-gradient(180deg,var(--red) var(--p,0%),#DDD6CB var(--p,0%))}.flow li{grid-template-columns:70px minmax(0,1fr);text-align:left;justify-items:start;column-gap:20px;align-items:start}.flow .dot{grid-row:span 2}.flow h3{margin-top:12px}}
+</style>
+<section class="band proc" id="come-lavoriamo">
+  <div class="wrap">
+    <div class="head"><div class="lab">Come lavoriamo</div><h2>Dal macello al tuo banco.</h2><p>Pochi passaggi, tutti in casa: così la carne arriva da te fresca e tagliata come serve a te.</p></div>
+    <ol class="flow" id="flow">
+      <li><span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h13v10H3zM16 10h4l1 3v4h-5"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg></span><h3>Arriva dal macello</h3><p>Riceviamo la carne quasi ogni giorno: magazzino leggero, giacenze minime.</p></li>
+      <li><span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l8-8"/><path d="M11 13l9-9c1 3 0 6-3 9l-3 3z"/></svg></span><h3>Sezionata a mano</h3><p>Al banco, non su linea automatica: tagli puliti e il minimo di scarti.</p></li>
+      <li><span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/></svg></span><h3>Su misura per te</h3><p>Disosso, porzionatura a peso e sottovuoto, anche per pochi chili.</p></li>
+      <li><span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><h3>Consegnata da noi</h3><p>Con mezzi refrigerati propri, nei giorni che ti servono.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.ass{background:var(--bg)}
+.ass .hd{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 40px;margin-bottom:clamp(28px,4vw,44px)}
+.ass .hd p{color:var(--mut);max-width:52ch;margin-top:14px}
+.fam{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.fam a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;padding:16px 20px;background:var(--card);border:1px solid var(--line);border-radius:12px;text-decoration:none;font:700 17px Montserrat,sans-serif}
+.fam a span{color:var(--red);font:600 14px 'Open Sans',sans-serif}
+.fam a:hover{border-color:var(--red)}
+.ass .more{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+@media(max-width:860px){.fam{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.fam{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ass" id="assortimento">
+  <div class="wrap">
+    <div class="hd">
+      <div><div class="lab">Assortimento</div><h2>Cosa trattiamo, tutto l'anno.</h2><p>Avicoli, carni rosse, selvaggina, uova e gastronomia, divisi per famiglia. Se un taglio non c'è, chiedilo: lo cerchiamo noi.</p></div>
+    </div>
+    <div class="fam">
+      <a href="assortimento/index.html#pollo">Pollo <span>→</span></a>
+      <a href="assortimento/index.html#tacchino">Tacchino <span>→</span></a>
+      <a href="assortimento/index.html#animali-da-cortile">Animali da cortile <span>→</span></a>
+      <a href="assortimento/index.html#bovino-e-vitello">Bovino e vitello <span>→</span></a>
+      <a href="assortimento/index.html#suino">Suino <span>→</span></a>
+      <a href="assortimento/index.html#agnello">Agnello <span>→</span></a>
+      <a href="assortimento/index.html#selvaggina">Selvaggina <span>→</span></a>
+      <a href="assortimento/index.html#uova-e-ovoprodotti">Uova e ovoprodotti <span>→</span></a>
+      <a href="assortimento/index.html#pronti-e-gastronomia">Pronti e gastronomia <span>→</span></a>
+    </div>
+    <div class="more">
+      <a class="btn p" href="assortimento/index.html">Vedi tutto l'assortimento</a>
+      <a class="btn s" href="#contatti" data-req="Listino settimanale">Richiedi il listino settimanale</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.start .head{text-align:center;margin-bottom:clamp(32px,5vw,52px)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.step{background:var(--card);border-radius:14px;padding:28px 26px 30px;display:flex;flex-direction:column;gap:12px}
+.step .tp{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.step .ic{width:52px;height:52px;border-radius:50%;background:var(--red);display:grid;place-items:center;color:#fff}
+.step .n{font:800 30px Montserrat,sans-serif;color:var(--lab)}
+.step p{color:var(--mut)}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band start" id="come-iniziare">
+  <div class="wrap">
+    <div class="head"><div class="lab">Come iniziare</div><h2>Lavorare con noi è semplice.</h2></div>
+    <div class="steps">
+      <div class="step"><div class="tp"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="n">01</span></div><h3>Contattaci</h3><p>Al telefono, via email o WhatsApp: dicci di cosa hai bisogno e parliamo direttamente.</p></div>
+      <div class="step"><div class="tp"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="n">02</span></div><h3>Ci adattiamo ai tuoi ritmi</h3><p>Orari flessibili per la ricezione degli ordini e giorni di consegna calibrati sulle esigenze della tua attività.</p></div>
+      <div class="step"><div class="tp"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="6" width="14" height="10"/><path d="M15 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></span><span class="n">03</span></div><h3>Metti alla prova la qualità</h3><p>Parti con un primo ordine di test: il modo più semplice per valutare di persona la nostra lavorazione e il nostro servizio.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{position:relative;background:#141210;overflow:hidden;--ink:#F2EFEA;--mut:#C2BDB5;--line:#3a3632;--lab:#F3C6B5;color:var(--ink)}
+.contact>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 15%;opacity:.22}
+.contact .wrap{position:relative;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(32px,5vw,72px);align-items:start}
+.ph{display:flex;flex-direction:column;gap:14px;margin:28px 0 32px}
+.ph a{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;text-decoration:none;font:800 clamp(28px,3.6vw,42px)/1.1 Montserrat,sans-serif;color:#fff}
+.ph a small{font:600 14px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--band2)}
+.ph svg{width:32px;height:32px;color:#E0704F}
+.box{background:#141210e6;border:1px solid var(--line);border-radius:14px;padding:24px;display:grid;gap:14px;color:var(--mut)}
+.box b{color:var(--ink);font:700 19px Montserrat,sans-serif}
+.box .qr{display:flex;gap:18px;align-items:center}
+.box .qr img{width:96px;height:96px;background:#fff;padding:8px;border-radius:10px;flex:none}
+.box a{color:var(--band2)}
+.frm{--ink:#1A1A1A;--mut:#4A4640;--line:#DDD6CB;color:var(--ink);background:#F7F3EC;border:0;border-radius:16px;padding:clamp(22px,3vw,32px);display:grid;gap:16px}
+.frm h3{font-size:24px}
+.frm .sub{color:var(--mut);font-size:15px;margin-top:-6px}
+.frm label{display:grid;gap:6px;font:600 14px Montserrat,sans-serif;color:var(--ink)}
+.frm input,.frm select,.frm textarea{font:16px 'Open Sans',sans-serif;color:var(--ink);background:#fff;border:1px solid #CFC6B8;border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
+.frm textarea{min-height:90px;resize:vertical}
+.frm input:focus,.frm select:focus,.frm textarea:focus{outline:3px solid var(--acc);outline-offset:1px;border-color:transparent}
+.frm .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.frm fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}
+.frm legend{font:600 14px Montserrat,sans-serif;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:block;cursor:pointer}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;background:#fff;border:1.5px solid #CFC6B8;border-radius:999px;font:600 15px 'Open Sans',sans-serif;color:var(--mut)}
+.chips input:checked+span{background:var(--red);border-color:var(--red);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
+.frm button{border:0;cursor:pointer;justify-content:center;width:100%}
+.frm .nota{font-size:13px;color:#6b655c}
+.frm .nota a{color:var(--acc)}
+@media(max-width:960px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.frm .two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contatti">
+  <img src="img/consegna.jpg" alt="">
+  <div class="wrap">
+    <div>
+      <div class="lab">Contatti</div>
+      <h2>Chiamaci o scrivici per un ordine, il listino o una visita.</h2>
+      <div class="ph">
+        <a href="https://wa.me/393468974365"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg><span data-wa-num>346 897 4365</span> <small>WhatsApp</small></a>
+        <a href="tel:+390442510222"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>0442 510222 <small>Ufficio</small></a>
+      </div>
+      <div class="box">
+        <b>Savicomm S.r.l.</b>
+        <div>Via Mottella 17 – 37054 Nogara (VR)<br><a href="mailto:ufficio@savicomm.it">ufficio@savicomm.it</a></div>
+        <div>Consegniamo con mezzi refrigerati propri tra <strong style="color:var(--ink)">Verona, Mantova e Milano</strong>.</div>
+        <div class="qr"><img src="img/qr-maps.svg" alt="QR code per la scheda Google Maps di Savicomm"><div>Posizione e orari su Google Maps.<br><a href="https://maps.google.com/?cid=8553284100900295675">Apri la mappa</a></div></div>
+      </div>
+    </div>
+    <form class="frm" id="modulo" novalidate>
+      <h3>Scrivici in 30 secondi</h3>
+      <p class="sub">Compila e premi il pulsante: si apre WhatsApp con il messaggio già pronto.</p>
+      <fieldset>
+        <legend>Cosa ti serve?</legend>
+        <div class="chips">
+          <label><input type="radio" name="req" value="Listino settimanale" checked><span>Listino settimanale</span></label>
+          <label><input type="radio" name="req" value="Informazioni sui prodotti"><span>Info sui prodotti</span></label>
+          <label><input type="radio" name="req" value="Fissare una visita"><span>Fissare una visita</span></label>
+          <label><input type="radio" name="req" value="Altro"><span>Altro</span></label>
+        </div>
+      </fieldset>
+      <div class="two">
+        <label>Nome e cognome<input id="f-nome" name="nome" autocomplete="name" required></label>
+        <label>Nome dell'attività<input id="f-att" name="att" autocomplete="organization" required></label>
+      </div>
+      <div class="two">
+        <label>Tipo di attività
+          <select id="f-tipo" name="tipo">
+            <option>Macelleria</option><option>Ristorante</option><option>Pasticceria</option><option>Gastronomia / alimentari</option><option>Altro</option>
+          </select>
+        </label>
+        <label>Comune<input id="f-com" name="com" autocomplete="address-level2" required></label>
+      </div>
+      <label>Messaggio <span style="font-weight:400;color:var(--mut)">(facoltativo)</span><textarea id="f-msg" name="msg" placeholder="Es. prodotti che ti interessano, quantità, giorni di consegna preferiti"></textarea></label>
+      <button class="btn p" type="submit"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Invia su WhatsApp</button>
+      <p class="nota">Il sito non salva i tuoi dati: li ricevi tu su WhatsApp e decidi se inviarli. <a href="privacy.html">Informativa privacy</a>.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+.mbar{display:none}
+@media(max-width:760px){
+.mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:10px;right:10px;bottom:10px;z-index:20;padding:8px;background:#fffffff2;backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 30px #0000002a;transform:translateY(140%);transition:transform .35s}
+.mbar.on{transform:none}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:11px;font:700 15px Montserrat,sans-serif;text-decoration:none}
+.mbar .w{background:var(--acc);color:#fff}.mbar .t{background:var(--red);color:#fff}
+.foot{padding-bottom:96px}}
+</style>
+<nav class="mbar" id="mbar" aria-label="Contatto rapido">
+  <a class="w" href="https://wa.me/393468974365"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+  <a class="t" href="tel:+390442510222"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Chiama</a>
+</nav>
+
+<style>
+.foot{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0;font-size:14px;color:var(--mut)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.foot img{height:60px;width:auto}
+.foot nav{display:flex;gap:20px}.foot nav a{color:var(--ink)}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <img src="img/logo-nero.svg" alt="Savicomm">
+    <div>Savicomm S.r.l. · Via Mottella 17, 37054 Nogara (VR) · P.IVA 05231760231<br>Laboratorio riconosciuto CE n. IT X6285 CE · Savicomm dal 1989</div>
+    <nav aria-label="Note legali"><a href="privacy.html">Privacy</a><a href="privacy.html#cookie">Cookie</a></nav>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/comune.js"></script>
+<script>
+{
+const f = document.getElementById('modulo');
+for (const a of document.querySelectorAll('[data-req]')) a.addEventListener('click', () => {
+  const r = f.querySelector('input[name=req][value="' + a.dataset.req + '"]'); if (r) r.checked = true;
+});
+f.addEventListener('submit', e => {
+  e.preventDefault();
+  for (const el of f.querySelectorAll('[required]')) el.value = el.value.trim();
+  if (!f.reportValidity()) return;
+  const v = id => document.getElementById(id).value.trim();
+  const req = f.querySelector('input[name=req]:checked').value;
+  let t = 'Buongiorno, sono ' + v('f-nome') + ' di ' + v('f-att') + ' (' + v('f-tipo').toLowerCase() + ', ' + v('f-com') + ').\nRichiesta: ' + req + '.';
+  if (v('f-msg')) t += '\n' + v('f-msg');
+  apriWa(t);
+});
+}
+</script>
+<script>
+{
+const R = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const els = document.querySelectorAll('.band .head, .band .intro, .pt, .card, .srv, .fam a, .step, .frm, .box, .ass .hd, .ph');
+els.forEach((e, i) => { e.classList.add('rv'); e.style.transitionDelay = ((i % 4) * 80) + 'ms'; });
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), {threshold: .15});
+els.forEach(e => io.observe(e));
+const flow = document.getElementById('flow');
+const io2 = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { flow.classList.add('in'); io2.disconnect(); } }), {threshold: .4});
+io2.observe(flow);
+
+const top = document.querySelector('.top'), mbar = document.getElementById('mbar'), hero = document.querySelector('.hero');
+const links = [...document.querySelectorAll('.nav a[href^="#"]')];
+const secs = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const onScroll = () => {
+  const y = scrollY;
+  top.classList.toggle('sh', y > 10);
+  mbar.classList.toggle('on', y > hero.offsetHeight * .7);
+  let cur = null; for (const s of secs) if (s.getBoundingClientRect().top < 140) cur = s.id;
+  links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + cur));
+};
+addEventListener('scroll', onScroll, {passive: true}); onScroll();
+}
+</script>
+</body>
+</html>
