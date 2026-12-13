@@ -17,7 +17,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Open Sans',system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
-h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.015em}
 h3{font-size:21px;font-weight:700;line-height:1.25}
 p{margin:0}a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
@@ -25,15 +25,14 @@ p{margin:0}a{color:inherit}
 .lab{font:700 14px/1 Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--lab);margin-bottom:14px}
 .lab::before{content:"";display:block;width:52px;height:5px;background:var(--red);margin-bottom:16px}
 .head .lab::before{margin-inline:auto}
+.mark{display:block;width:52px;height:5px;border-radius:1px;background:var(--red);margin-bottom:20px}
+.head .mark{margin-inline:auto}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:700 16px Montserrat,sans-serif;text-decoration:none}
 .btn.p{background:var(--acc);color:#fff}.btn.p:hover{background:#006d30}
 .btn.s{border:1.5px solid var(--red);color:var(--red)}.btn.s:hover{background:var(--red);color:#fff}
 .hero .btn.s{border-color:#ffffff88;color:#fff}.hero .btn.s:hover{background:none;border-color:#fff}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -51,6 +50,7 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .top{transition:box-shadow .3s}.top.sh{box-shadow:0 6px 24px #1a120a14}
 .nav .btn{min-height:42px;padding:0 18px;font-size:15px;color:#fff}.nav .btn:hover{color:#fff}
 @media(max-width:860px){.nav a:not(.btn){display:none}}
+@media(max-width:480px){.nav .xs{display:none}}
 </style>
 <header class="top">
   <div class="wrap">
@@ -60,29 +60,27 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
       <a href="#servizi">Cosa facciamo</a>
       <a href="assortimento/index.html">Assortimento</a>
             <a href="#contatti">Contatti</a>
-      <a class="btn p" href="https://wa.me/393468974365">Scrivici su WhatsApp</a>
+      <a class="btn p" href="https://wa.me/393468974365"><span class="xs">Scrivici su&nbsp;</span>WhatsApp</a>
     </nav>
   </div>
 </header>
 
 <style>
 .hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;overflow:hidden;background:#0d0d0d;border-bottom:10px solid var(--band)}
-.hero>img{position:absolute;top:0;right:0;width:62%;height:100%;object-fit:cover;object-position:40% 75%;animation:zoom 18s ease-out both}
-@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero>img{position:absolute;top:0;right:0;width:62%;height:100%;object-fit:cover;object-position:40% 75%}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0d0d0d 0%,#0d0d0d 38%,rgba(13,13,13,.55) 50%,rgba(13,13,13,0) 66%)}
 .hero .wrap{position:relative;z-index:2;width:100%;padding-top:96px;padding-bottom:clamp(48px,7vw,88px)}
 .hero h1,.hero p{max-width:min(46ch,46vw)}
 .since{font:600 15px Montserrat,sans-serif;letter-spacing:.3em;color:#E9E4DC;margin-bottom:20px}
-.hero h1{font-size:clamp(38px,5.2vw,64px);font-weight:800;line-height:1.04;max-width:12ch;color:#fff}
+.hero h1{font-size:clamp(36px,4.4vw,58px);font-weight:800;line-height:1.06;letter-spacing:-.02em;max-width:none;color:#fff}
 .hero p{font-size:clamp(17px,1.6vw,20px);color:#ddd8d0;max-width:46ch;margin-top:22px}
 .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
-@media(max-width:860px){.hero{display:block;min-height:0}.hero>img{position:relative;width:100%;height:320px;object-position:40% 80%}.hero::before{display:none}.hero .wrap{padding-top:32px}.hero h1,.hero p{max-width:none}}
+@media(max-width:860px){.hero{display:block;min-height:0}.hero>img{position:relative;width:100%;height:320px;object-position:40% 80%}.hero::before{display:none}.hero .wrap{padding-top:32px}.hero h1,.hero p{max-width:none}.hero h1{font-size:8.2vw}}
 </style>
 <section class="hero" id="inizio">
   <img src="img/hero.jpg" alt="Mani di un macellaio che sezionano un pollo giallo intero su un tagliere professionale">
   <div class="wrap">
-    <div class="since">DAL 1989 · NOGARA (VR)</div>
-    <h1>Fresco ogni giorno. Tagliato su misura. Puntuale da te.</h1>
+    <h1>Fresco ogni giorno.<br>Tagliato su misura.<br>Puntuale da te.</h1>
     <p>Laboratorio di sezionamento e ingrosso carni. Lavoriamo per macellerie, ristoranti e pasticcerie tra Verona, Mantova e Milano.</p>
     <div class="cta">
       <a class="btn p" href="https://wa.me/393468974365"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg><span data-wa-num>346 897 4365</span></a>
@@ -97,7 +95,7 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .ab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px);align-items:start}
 .ab .intro p{color:var(--mut);font-size:18px;margin-top:22px}
 .pts{display:grid;gap:0}
-.pt{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;padding:24px 0;border-top:1px solid var(--line)}
+.pt{padding:24px 0;border-top:1px solid var(--line)}
 .pt:last-child{border-bottom:1px solid var(--line)}
 .pt b{font:800 30px/1 Montserrat,sans-serif;color:var(--lab)}
 .pt p{color:var(--mut);margin-top:6px}
@@ -106,15 +104,15 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 <section class="band about" id="chi-siamo">
   <div class="wrap ab">
     <div class="intro">
-      <div class="lab">Chi siamo</div>
+      <span class="mark" aria-hidden="true"></span>
       <h2>Lavoriamo la carne a Nogara dal 1989.</h2>
       <p>Dal 2008 operiamo nel nostro laboratorio di sezionamento con riconoscimento CE: selezioniamo carne fresca direttamente dal macello, la lavoriamo a mano e la consegniamo con mezzi refrigerati propri a macellerie, ristoranti e pasticcerie.</p>
     </div>
     <div class="pts">
-      <div class="pt"><b>01</b><div><h3>Fresco, non di magazzino</h3><p>Magazzino leggero e rotazione rapida: riceviamo la carne dal macello quasi quotidianamente, riducendo al minimo i tempi di giacenza.</p></div></div>
-      <div class="pt"><b>02</b><div><h3>Tagliato a mano</h3><p>Sezionamento a banco e massima resa: lavoriamo a mano, non su linea automatica, per garantire tagli puliti e scarti di rifilatura ridotti al minimo.</p></div></div>
-      <div class="pt"><b>03</b><div><h3>Su misura, anche per pochi chili</h3><p>Mezza lombata, mezzo carrè o tagli disossati: lavoriamo su misura e senza minimi d'ordine, garantendo la massima precisione anche su piccole quantità.</p></div></div>
-      <div class="pt"><b>04</b><div><h3>Carne e uova, un solo fornitore</h3><p>Assortimento completo in un'unica consegna: pollame, coniglio, anatra, agnello, bovino e suino, oltre a uova e ovoprodotti. Un solo ordine per semplificare i tuoi approvvigionamenti.</p></div></div>
+      <div class="pt"><h3>Fresco, non di magazzino</h3><p>Magazzino leggero e rotazione rapida: riceviamo la carne dal macello quasi quotidianamente, riducendo al minimo i tempi di giacenza.</p></div>
+      <div class="pt"><h3>Tagliato a mano</h3><p>Sezionamento a banco e massima resa: lavoriamo a mano, non su linea automatica, per garantire tagli puliti e scarti di rifilatura ridotti al minimo.</p></div>
+      <div class="pt"><h3>Su misura, anche per pochi chili</h3><p>Mezza lombata, mezzo carrè o tagli disossati: lavoriamo su misura e senza minimi d'ordine, garantendo la massima precisione anche su piccole quantità.</p></div>
+      <div class="pt"><h3>Carne e uova, un solo fornitore</h3><p>Assortimento completo in un'unica consegna: pollame, coniglio, anatra, agnello, bovino e suino, oltre a uova e ovoprodotti. Un solo ordine per semplificare i tuoi approvvigionamenti.</p></div>
     </div>
   </div>
 </section>
@@ -126,7 +124,7 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .card{background:var(--card);border-radius:14px;box-shadow:0 1px 0 var(--line);overflow:hidden;display:flex;flex-direction:column}
 .card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .card .tx{padding:24px 24px 28px;display:flex;flex-direction:column;gap:10px}
-.card .k{font:700 13px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--lab)}
+.card .k{font:700 15px Montserrat,sans-serif;color:var(--lab)}
 .card p{color:var(--mut);font-size:16px}
 .srv{margin-top:40px;background:var(--band);border-radius:14px;padding:26px 28px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 28px}
 .srv div{color:#fff;display:flex;gap:12px;align-items:center;font:600 16px/1.35 'Open Sans',sans-serif}
@@ -136,19 +134,19 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 </style>
 <section class="band svc" id="servizi">
   <div class="wrap">
-    <div class="head"><div class="lab">Cosa facciamo</div><h2>Cosa possiamo fare per te</h2></div>
+    <div class="head"><span class="mark" aria-hidden="true"></span><h2>Cosa possiamo fare per te</h2></div>
     <div class="cards">
       <article class="card">
         <img src="img/macellerie.jpg" alt="Tagli di pollo giallo su ardesia con coltello" style="object-position:center 68%">
-        <div class="tx"><div class="k">Macellerie</div><h3>Taglio artigianale, pronto per il tuo banco</h3><p>Specialisti nel pollo giallo pesante: intero o tagliato a mano per garantirti la massima resa. Accanto al pollo, tutto l'assortimento di avicoli di nicchia, carni bianche e rosse per un banco sempre completo.</p></div>
+        <div class="tx"><div class="k">Per le macellerie</div><h3>Taglio artigianale, pronto per il tuo banco</h3><p>Specialisti nel pollo giallo pesante: intero o tagliato a mano per garantirti la massima resa. Accanto al pollo, tutto l'assortimento di avicoli di nicchia, carni bianche e rosse per un banco sempre completo.</p></div>
       </article>
       <article class="card">
         <img src="img/ristoranti.jpg" alt="Costate di manzo e tagli di maiale, alcuni sottovuoto">
-        <div class="tx"><div class="k">Ristoranti</div><h3>Porzionature precise, zero sprechi in cucina</h3><p>Pezzature e tagli calibrati su richiesta, disponibili anche sottovuoto per una conservazione prolungata.</p></div>
+        <div class="tx"><div class="k">Per i ristoranti</div><h3>Porzionature precise, zero sprechi in cucina</h3><p>Pezzature e tagli calibrati su richiesta, disponibili anche sottovuoto per una conservazione prolungata.</p></div>
       </article>
       <article class="card">
         <img src="img/pasticcerie.jpg" alt="Uova bianche in alveoli e tuorli in una ciotola">
-        <div class="tx"><div class="k">Pasticcerie</div><h3>Uova fresche e ovoprodotti, puntuali nel tuo laboratorio</h3><p>Uova fresche e ovoprodotti pastorizzati: tuorlo, albume e misto d'uovo. Consegnati a temperatura controllata per le tue lavorazioni quotidiane.</p></div>
+        <div class="tx"><div class="k">Per le pasticcerie</div><h3>Uova fresche e ovoprodotti, puntuali nel tuo laboratorio</h3><p>Uova fresche e ovoprodotti pastorizzati: tuorlo, albume e misto d'uovo. Consegnati a temperatura controllata per le tue lavorazioni quotidiane.</p></div>
       </article>
     </div>
     <div class="srv" aria-label="Il servizio">
@@ -179,7 +177,7 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 </style>
 <section class="band proc" id="come-lavoriamo">
   <div class="wrap">
-    <div class="head"><div class="lab">Come lavoriamo</div><h2>Dal macello al tuo banco.</h2><p>Pochi passaggi, tutti in casa: così la carne arriva da te fresca e tagliata come serve a te.</p></div>
+    <div class="head"><span class="mark" aria-hidden="true"></span><h2>Dal macello al tuo banco.</h2><p>Pochi passaggi, tutti in casa: così la carne arriva da te fresca e tagliata come serve a te.</p></div>
     <ol class="flow" id="flow">
       <li><span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h13v10H3zM16 10h4l1 3v4h-5"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg></span><h3>Arriva dal macello</h3><p>Riceviamo la carne quasi ogni giorno: magazzino leggero, giacenze minime.</p></li>
       <li><span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l8-8"/><path d="M11 13l9-9c1 3 0 6-3 9l-3 3z"/></svg></span><h3>Sezionata a mano</h3><p>Al banco, non su linea automatica: tagli puliti e il minimo di scarti.</p></li>
@@ -190,12 +188,13 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 </section>
 
 <style>
-.ass{background:var(--bg)}
+.ass{background:var(--bg2)}
 .ass .hd{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 40px;margin-bottom:clamp(28px,4vw,44px)}
 .ass .hd p{color:var(--mut);max-width:52ch;margin-top:14px}
 .fam{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.fam a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;padding:16px 20px;background:var(--card);border:1px solid var(--line);border-radius:12px;text-decoration:none;font:700 17px Montserrat,sans-serif}
-.fam a span{color:var(--red);font:600 14px 'Open Sans',sans-serif}
+.fam a{display:grid;gap:4px;align-content:start;padding:18px 20px 20px;background:var(--card);border:1px solid var(--line);border-radius:12px;text-decoration:none}
+.fam a b{font:700 18px Montserrat,sans-serif;transition:color .2s}.fam a:hover b{color:var(--red)}
+.fam a span{color:var(--mut);font-size:15px;line-height:1.4}
 .fam a:hover{border-color:var(--red)}
 .ass .more{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
 @media(max-width:860px){.fam{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -204,18 +203,18 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 <section class="band ass" id="assortimento">
   <div class="wrap">
     <div class="hd">
-      <div><div class="lab">Assortimento</div><h2>Cosa trattiamo, tutto l'anno.</h2><p>Avicoli, carni rosse, selvaggina, uova e gastronomia, divisi per famiglia. Se un taglio non c'è, chiedilo: lo cerchiamo noi.</p></div>
+      <div><span class="mark" aria-hidden="true"></span><h2>Cosa trattiamo, tutto l'anno.</h2><p>Avicoli, carni rosse, selvaggina, uova e gastronomia, divisi per famiglia. Se un taglio non c'è, chiedilo: lo cerchiamo noi.</p></div>
     </div>
     <div class="fam">
-      <a href="assortimento/index.html#pollo">Pollo <span>→</span></a>
-      <a href="assortimento/index.html#tacchino">Tacchino <span>→</span></a>
-      <a href="assortimento/index.html#animali-da-cortile">Animali da cortile <span>→</span></a>
-      <a href="assortimento/index.html#bovino-e-vitello">Bovino e vitello <span>→</span></a>
-      <a href="assortimento/index.html#suino">Suino <span>→</span></a>
-      <a href="assortimento/index.html#agnello">Agnello <span>→</span></a>
-      <a href="assortimento/index.html#selvaggina">Selvaggina <span>→</span></a>
-      <a href="assortimento/index.html#uova-e-ovoprodotti">Uova e ovoprodotti <span>→</span></a>
-      <a href="assortimento/index.html#pronti-e-gastronomia">Pronti e gastronomia <span>→</span></a>
+      <a href="assortimento/index.html#pollo"><b>Pollo</b><span>bustone giallo, petto, cosce, ali</span></a>
+      <a href="assortimento/index.html#tacchino"><b>Tacchino</b><span>fesa, fusi, sovracosce, ali</span></a>
+      <a href="assortimento/index.html#animali-da-cortile"><b>Animali da cortile</b><span>gallina, cappone, coniglio, faraona, anatra</span></a>
+      <a href="assortimento/index.html#bovino-e-vitello"><b>Bovino e vitello</b><span>lombata, costata, fesa, girello</span></a>
+      <a href="assortimento/index.html#suino"><b>Suino</b><span>lonza, filetto, coppa, costine</span></a>
+      <a href="assortimento/index.html#agnello"><b>Agnello</b><span>carrè, costolette, cosce</span></a>
+      <a href="assortimento/index.html#selvaggina"><b>Selvaggina</b><span>cinghiale, cervo, capriolo, lepre</span></a>
+      <a href="assortimento/index.html#uova-e-ovoprodotti"><b>Uova e ovoprodotti</b><span>uova fresche, tuorlo, albume</span></a>
+      <a href="assortimento/index.html#pronti-e-gastronomia"><b>Pronti e gastronomia</b><span>salamella, luganega, cotechino, spiedini</span></a>
     </div>
     <div class="more">
       <a class="btn p" href="assortimento/index.html">Vedi tutto l'assortimento</a>
@@ -236,7 +235,7 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 </style>
 <section class="band start" id="come-iniziare">
   <div class="wrap">
-    <div class="head"><div class="lab">Come iniziare</div><h2>Lavorare con noi è semplice.</h2></div>
+    <div class="head"><span class="mark" aria-hidden="true"></span><h2>Lavorare con noi è semplice.</h2></div>
     <div class="steps">
       <div class="step"><div class="tp"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="n">01</span></div><h3>Contattaci</h3><p>Al telefono, via email o WhatsApp: dicci di cosa hai bisogno e parliamo direttamente.</p></div>
       <div class="step"><div class="tp"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="n">02</span></div><h3>Ci adattiamo ai tuoi ritmi</h3><p>Orari flessibili per la ricezione degli ordini e giorni di consegna calibrati sulle esigenze della tua attività.</p></div>
@@ -284,7 +283,7 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
   <img src="img/consegna.jpg" alt="">
   <div class="wrap">
     <div>
-      <div class="lab">Contatti</div>
+      <span class="mark" aria-hidden="true"></span>
       <h2>Chiamaci o scrivici per un ordine, il listino o una visita.</h2>
       <div class="ph">
         <a href="https://wa.me/393468974365"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg><span data-wa-num>346 897 4365</span> <small>WhatsApp</small></a>
@@ -379,10 +378,7 @@ f.addEventListener('submit', e => {
 <script>
 {
 const R = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const els = document.querySelectorAll('.band .head, .band .intro, .pt, .card, .srv, .fam a, .step, .frm, .box, .ass .hd, .ph');
-els.forEach((e, i) => { e.classList.add('rv'); e.style.transitionDelay = ((i % 4) * 80) + 'ms'; });
-const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), {threshold: .15});
-els.forEach(e => io.observe(e));
+
 const flow = document.getElementById('flow');
 const io2 = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { flow.classList.add('in'); io2.disconnect(); } }), {threshold: .4});
 io2.observe(flow);

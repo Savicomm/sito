@@ -21,6 +21,8 @@ p{margin:0}a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
 .lab{font:700 14px/1 Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--lab);margin-bottom:14px}
 .lab::before{content:"";display:block;width:52px;height:5px;background:var(--red);margin-bottom:16px}
+.mark{display:block;width:52px;height:5px;border-radius:1px;background:var(--red);margin-bottom:20px}
+.cerca .mark{background:#F3C6B5}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:700 16px Montserrat,sans-serif;text-decoration:none}
 .btn.p{background:var(--acc);color:#fff}.btn.p:hover{background:#006d30}
 .btn.s{border:1.5px solid var(--red);color:var(--red)}.btn.s:hover{background:var(--red);color:#fff}
@@ -41,6 +43,7 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .nav a{text-decoration:none;color:var(--mut)}.nav a:hover{color:var(--red)}
 .nav .btn{min-height:42px;padding:0 18px;font-size:15px;color:#fff}.nav .btn:hover{color:#fff}
 @media(max-width:860px){.nav a:not(.btn){display:none}}
+@media(max-width:480px){.nav .xs{display:none}}
 </style>
 <header class="top">
   <div class="wrap">
@@ -49,7 +52,7 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
       <a href="../index.html#chi-siamo">Chi siamo</a>
       <a href="../index.html#servizi">Cosa facciamo</a>
       <a href="../index.html#contatti">Contatti</a>
-      <a class="btn p" href="https://wa.me/393468974365">Scrivici su WhatsApp</a>
+      <a class="btn p" href="https://wa.me/393468974365"><span class="xs">Scrivici su&nbsp;</span>WhatsApp</a>
     </nav>
   </div>
 </header>
@@ -59,7 +62,7 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .intro>img{position:absolute;top:0;right:0;width:46%;height:100%;object-fit:cover;object-position:center 70%}
 .intro::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0d0d0d 0%,#0d0d0d 50%,rgba(13,13,13,.4) 62%,rgba(13,13,13,0) 78%)}
 .intro .wrap{position:relative;z-index:2;padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(36px,5vw,60px)}
-.intro h1{font-size:clamp(34px,4.6vw,54px);font-weight:800;max-width:14ch;color:#fff}
+.intro h1{font-size:clamp(34px,4.6vw,54px);font-weight:800;letter-spacing:-.02em;max-width:14ch;color:#fff}
 .intro p{color:#ddd8d0;max-width:48ch;margin-top:18px;font-size:clamp(16px,1.5vw,19px)}
 .intro .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 @media(max-width:760px){.intro>img{display:none}.intro::before{display:none}}
@@ -67,7 +70,7 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 <section class="intro">
   <img src="../img/macellerie.jpg" alt="">
   <div class="wrap">
-    <div class="lab">Assortimento</div>
+    <span class="mark" aria-hidden="true"></span>
     <h1>Il nostro assortimento</h1>
     <p>I prodotti che trattiamo con continuità, sezionati a mano nel nostro laboratorio di Nogara. Lavoriamo su misura: disosso, porzionatura a peso, sottovuoto, fresco e surgelato, senza minimi d'ordine.</p>
     <div class="cta">
@@ -98,11 +101,11 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .list{padding:clamp(28px,4vw,48px) 0 clamp(40px,6vw,72px)}
 .fm{padding:28px 0 34px;border-bottom:1px solid var(--line)}
 .fm:first-child{padding-top:0}
-.fm>h2{font-size:clamp(26px,3vw,34px);font-weight:800;display:flex;align-items:baseline;gap:14px}
+.fm>h2{font-size:clamp(26px,3vw,34px);font-weight:800;letter-spacing:-.015em;display:flex;align-items:baseline;gap:14px}
 .fm>h2::before{content:"";align-self:center;width:6px;height:.9em;background:var(--red);border-radius:2px}
 .fm>h2 small{font:600 15px 'Open Sans',sans-serif;color:var(--mut)}
 .gr{margin-top:22px}
-.gr h3{font:700 14px Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--lab);margin-bottom:10px}
+.gr h3{font:700 16px Montserrat,sans-serif;color:var(--lab);margin-bottom:10px}
 .items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .it{border:1px solid #ECE5D9;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border-radius:10px;padding:10px 8px 10px 16px;min-height:56px}
 .it .t{display:grid;gap:2px}
@@ -138,7 +141,7 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 <section class="cerca">
   <div class="wrap">
     <div>
-      <div class="lab">Siamo grossisti</div>
+      <span class="mark" aria-hidden="true"></span>
       <h2>Non lo trovi qui? Chiedilo.</h2>
       <p>Qui vedi ciò che trattiamo con continuità, ma non è un limite. Per un taglio speciale o un prodotto fuori elenco ci attiviamo per procurartelo e ti aggiorniamo su disponibilità e consegna.</p>
     </div>
