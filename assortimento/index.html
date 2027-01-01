@@ -12,7 +12,7 @@
    PICTURE: la lista stessa, con filtri per famiglia e ricerca subito in alto
    COLOUR and TYPE: crema, rosso mattone, verde Savicomm come il folder; Montserrat + Open Sans
    LAYOUT: barra filtri fissa, famiglie a bande, prodotti in griglia che diventa colonna su telefono */
-:root{color-scheme:light;--bg:#F7F3EC;--bg2:#EFE8DC;--card:#fff;--ink:#1A1A1A;--mut:#4A4640;--line:#DDD6CB;--acc:#00843A;--red:#A8321E;--lab:#00843A;--band:#7A2418;--band2:#F3C6B5;--sea:#E9A23B}
+:root{color-scheme:light;--bg:#F1E9DC;--bg2:#F7F3EC;--card:#fff;--ink:#1A1A1A;--mut:#4A4640;--line:#D8CDBB;--acc:#00843A;--red:#A8321E;--lab:#00843A;--band:#7A2418;--band2:#F3C6B5;--sea:#E9A23B}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:150px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Open Sans',system-ui,sans-serif;overflow-x:clip}
@@ -37,7 +37,7 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .top{background:var(--bg);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
 .top img{height:50px;width:auto;display:block}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand span{font:700 12px/1.25 Montserrat,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);border-left:1.5px solid #CFC6B8;padding-left:12px;white-space:nowrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand span{font:700 12px/1.25 Montserrat,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--band);border-left:1.5px solid var(--line);padding-left:12px;white-space:nowrap}
 
 .nav{display:flex;gap:26px;align-items:center;font:600 15px Montserrat,sans-serif}
 .nav a{text-decoration:none;color:var(--mut)}.nav a:hover{color:var(--red)}
@@ -47,40 +47,43 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 </style>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="../index.html" aria-label="Savicomm, torna alla home"><img src="../img/logo-nero.svg" alt="Savicomm"><span>dal<br>1989</span></a>
+    <a class="brand" href="../index.html" aria-label="Savicomm, torna alla home"><img src="../img/logo-rosso.svg" alt="Savicomm"><span>dal<br>1989</span></a>
     <nav class="nav" aria-label="Sezioni">
+      <a href="../index.html">Home</a>
       <a href="../index.html#chi-siamo">Chi siamo</a>
       <a href="../index.html#servizi">Cosa facciamo</a>
       <a href="../index.html#contatti">Contatti</a>
-      <a class="btn p" href="https://wa.me/393468974365"><span class="xs">Scrivici su&nbsp;</span>WhatsApp</a>
+      <a class="btn p" href="https://wa.me/393511105341"><span class="xs">Scrivici su&nbsp;</span>WhatsApp</a>
     </nav>
   </div>
 </header>
 
 <style>
-.intro{position:relative;overflow:hidden;background:#0d0d0d;border-bottom:10px solid var(--band);--lab:#F3C6B5}
+.intro{position:relative;overflow:hidden;background:var(--bg);border-bottom:10px solid var(--band)}
 .intro>img{position:absolute;top:0;right:0;width:46%;height:100%;object-fit:cover;object-position:center 70%}
-.intro::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0d0d0d 0%,#0d0d0d 50%,rgba(13,13,13,.4) 62%,rgba(13,13,13,0) 78%)}
+.intro::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#F1E9DC 0%,#F1E9DC 52%,rgba(241,233,220,.6) 60%,rgba(241,233,220,0) 72%)}
 .intro .wrap{position:relative;z-index:2;padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(36px,5vw,60px)}
-.intro h1{font-size:clamp(34px,4.6vw,54px);font-weight:800;letter-spacing:-.02em;max-width:14ch;color:#fff}
-.intro p{color:#ddd8d0;max-width:48ch;margin-top:18px;font-size:clamp(16px,1.5vw,19px)}
+.intro h1{font-size:clamp(34px,4.6vw,54px);font-weight:800;letter-spacing:-.02em;max-width:14ch;color:var(--ink)}
+.intro p{color:var(--mut);max-width:48ch;margin-top:18px;font-size:clamp(16px,1.5vw,19px)}
 .intro .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.back{display:inline-flex;align-items:center;gap:6px;margin-bottom:22px;min-height:40px;padding:0 14px 0 8px;border-radius:999px;background:#fff;border:1px solid var(--line);font:600 14px Montserrat,sans-serif;color:var(--red);text-decoration:none}.back svg{width:18px;height:18px}.back:hover{border-color:var(--red)}
 @media(max-width:760px){.intro>img{display:none}.intro::before{display:none}}
 </style>
 <section class="intro">
   <img src="../img/macellerie.jpg" alt="">
   <div class="wrap">
+    <a class="back" href="../index.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Torna alla home</a>
     <span class="mark" aria-hidden="true"></span>
     <h1>Il nostro assortimento</h1>
     <p>I prodotti che trattiamo con continuità, sezionati a mano nel nostro laboratorio di Nogara. Lavoriamo su misura: disosso, porzionatura a peso, sottovuoto, fresco e surgelato, senza minimi d'ordine.</p>
     <div class="cta">
-      <a class="btn p" href="https://wa.me/393468974365?text=Buongiorno%2C%20vorrei%20ricevere%20il%20vostro%20listino%20settimanale.">Richiedi il listino settimanale</a>
+      <a class="btn p" href="https://wa.me/393511105341?text=Buongiorno%2C%20vorrei%20ricevere%20il%20vostro%20listino%20settimanale.">Richiedi il listino settimanale</a>
     </div>
   </div>
 </section>
 
 <style>
-.bar{position:sticky;top:0;z-index:10;background:#F7F3ECf2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{position:sticky;top:0;z-index:10;background:#F1E9DCf2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .bar .wrap{display:grid;gap:12px;padding-top:14px;padding-bottom:14px}
 .srch{position:relative;max-width:420px}
 .srch svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--mut);width:20px;height:20px}
@@ -146,7 +149,7 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
       <p>Qui vedi ciò che trattiamo con continuità, ma non è un limite. Per un taglio speciale o un prodotto fuori elenco ci attiviamo per procurartelo e ti aggiorniamo su disponibilità e consegna.</p>
     </div>
     <div class="cta">
-      <a class="btn p" href="https://wa.me/393468974365?text=Buongiorno%2C%20cerco%20un%20prodotto%20che%20non%20vedo%20nel%20vostro%20assortimento%3A%20"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Chiedi su WhatsApp</a>
+      <a class="btn p" href="https://wa.me/393511105341?text=Buongiorno%2C%20cerco%20un%20prodotto%20che%20non%20vedo%20nel%20vostro%20assortimento%3A%20"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Chiedi su WhatsApp</a>
       <a class="btn s" href="tel:+390442510222">Chiama 0442 510222</a>
       <p class="note">I prezzi sono nel listino settimanale, inviato su richiesta.</p>
     </div>
@@ -154,14 +157,14 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 </section>
 
 <style>
-.foot{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0;font-size:14px;color:var(--mut)}
+.foot{background:var(--bg);border-top:1px solid var(--line);padding:34px 0;font-size:14px;color:var(--mut)}
 .foot .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
 .foot img{height:60px;width:auto}
 .foot nav{display:flex;gap:20px}.foot nav a{color:var(--ink)}
 </style>
 <footer class="foot">
   <div class="wrap">
-    <img src="../img/logo-nero.svg" alt="Savicomm">
+    <a class="brand" href="../index.html"><img src="../img/logo-rosso.svg" alt="Savicomm"><span>dal<br>1989</span></a>
     <div>Savicomm S.r.l. · Via Mottella 17, 37054 Nogara (VR) · P.IVA 05231760231<br>Laboratorio riconosciuto CE n. IT X6285 CE · Savicomm dal 1989</div>
     <nav aria-label="Note legali"><a href="../privacy.html">Privacy</a><a href="../privacy.html#cookie">Cookie</a></nav>
   </div>
